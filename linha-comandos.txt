@@ -1,0 +1,3 @@
+pwd — mostra o caminho completo do diretório atual.
+ls -a — lista os ficheiros da pasta, incluindo os ocultos.
+echo texto > enunciado.txt — cria o ficheiro e escreve texto nele (ou substitui o conteúdo, se o ficheiro já existir).
